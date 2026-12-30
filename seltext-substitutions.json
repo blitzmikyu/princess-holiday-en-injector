@@ -1,0 +1,487 @@
+[
+ {
+  "line": 5335,
+  "var": "$sel_text1",
+  "en": "\"Hair ornament for 200 notes -- shut up\""
+ },
+ {
+  "line": 5336,
+  "var": "$sel_text2",
+  "en": "\"Hair ornament for 180 notes -- shut up\""
+ },
+ {
+  "line": 5801,
+  "var": "$sel_text1",
+  "en": "Help him"
+ },
+ {
+  "line": 5802,
+  "var": "$sel_text2",
+  "en": "Sit back and enjoy the show"
+ },
+ {
+  "line": 7025,
+  "var": "$sel_text1",
+  "en": "Apologize"
+ },
+ {
+  "line": 7026,
+  "var": "$sel_text2",
+  "en": "Act high and mighty"
+ },
+ {
+  "line": 7269,
+  "var": "$sel_text1",
+  "en": "\"Of course. Talk, or you can't stay\""
+ },
+ {
+  "line": 7270,
+  "var": "$sel_text2",
+  "en": "\"I won't force you to talk, but...\""
+ },
+ {
+  "line": 7944,
+  "var": "$sel_text1",
+  "en": "\"Let's sleep together in my bed\""
+ },
+ {
+  "line": 7945,
+  "var": "$sel_text2",
+  "en": "\"So you'll sleep with Leticia\""
+ },
+ {
+  "line": 8353,
+  "var": "$sel_text1",
+  "en": "Wait a while"
+ },
+ {
+  "line": 8354,
+  "var": "$sel_text2",
+  "en": "Ah -- GO!"
+ },
+ {
+  "line": 10726,
+  "var": "$sel_text1",
+  "en": "Get angry"
+ },
+ {
+  "line": 10727,
+  "var": "$sel_text2",
+  "en": "Laugh it off"
+ },
+ {
+  "line": 13176,
+  "var": "$sel_text1",
+  "en": "Start exploring"
+ },
+ {
+  "line": 13177,
+  "var": "$sel_text2",
+  "en": "Sleep while waiting"
+ },
+ {
+  "line": 13345,
+  "var": "$sel_text1",
+  "en": "I prefer your usual look"
+ },
+ {
+  "line": 13346,
+  "var": "$sel_text2",
+  "en": "I hardly recognize you"
+ },
+ {
+  "line": 14689,
+  "var": "$sel_text1",
+  "en": "\"Why not?\""
+ },
+ {
+  "line": 14690,
+  "var": "$sel_text2",
+  "en": "Open the door lightning-fast"
+ },
+ {
+  "line": 15721,
+  "var": "$sel_text1",
+  "en": "Run for the alley"
+ },
+ {
+  "line": 15722,
+  "var": "$sel_text2",
+  "en": "Sneak a peek into the alley"
+ },
+ {
+  "line": 16510,
+  "var": "$sel_text1",
+  "en": "Fee seems to be having fun too"
+ },
+ {
+  "line": 16511,
+  "var": "$sel_text2",
+  "en": "Fee sure has it rough too"
+ },
+ {
+  "line": 16747,
+  "var": "$sel_text1",
+  "en": "\"It's just not like you\""
+ },
+ {
+  "line": 16748,
+  "var": "$sel_text2",
+  "en": "\"Actually, it might suit you\""
+ },
+ {
+  "line": 17317,
+  "var": "$sel_text1",
+  "en": "Answer honestly"
+ },
+ {
+  "line": 17318,
+  "var": "$sel_text2",
+  "en": "Dodge with a vague answer"
+ },
+ {
+  "line": 19656,
+  "var": "$sel_text1",
+  "en": "\"The one that looks easy to move in\""
+ },
+ {
+  "line": 19657,
+  "var": "$sel_text2",
+  "en": "\"That one with the frills\""
+ },
+ {
+  "line": 20189,
+  "var": "$sel_text1",
+  "en": "Break it up"
+ },
+ {
+  "line": 20190,
+  "var": "$sel_text2",
+  "en": "Just watch"
+ },
+ {
+  "line": 21066,
+  "var": "$sel_text1",
+  "en": "Whoa -- bloodlust!"
+ },
+ {
+  "line": 21067,
+  "var": "$sel_text2",
+  "en": "Sneak Pia a fish"
+ },
+ {
+  "line": 21375,
+  "var": "$sel_text1",
+  "en": "Lend her a hand..."
+ },
+ {
+  "line": 21376,
+  "var": "$sel_text2",
+  "en": "It's all experience. Stay quiet"
+ },
+ {
+  "line": 23027,
+  "var": "$sel_text1",
+  "en": "Pinch her nose"
+ },
+ {
+  "line": 23028,
+  "var": "$sel_text2",
+  "en": "Pinch her cheek"
+ },
+ {
+  "line": 23609,
+  "var": "$sel_text1",
+  "en": "Is Fee her teacher?"
+ },
+ {
+  "line": 23610,
+  "var": "$sel_text2",
+  "en": "Is Rae her teacher?"
+ },
+ {
+  "line": 25152,
+  "var": "$sel_text1",
+  "en": "Warn her before Rae gets mad"
+ },
+ {
+  "line": 25153,
+  "var": "$sel_text2",
+  "en": "See what she's up to"
+ },
+ {
+  "line": 25441,
+  "var": "$sel_text1",
+  "en": "\"Yeah, you've got a point\""
+ },
+ {
+  "line": 25442,
+  "var": "$sel_text2",
+  "en": "\"Does it really matter?\""
+ },
+ {
+  "line": 26986,
+  "var": "$sel_text1",
+  "en": "That's a pretty tempting offer"
+ },
+ {
+  "line": 26987,
+  "var": "$sel_text2",
+  "en": "Nah, that's really too much..."
+ },
+ {
+  "line": 27287,
+  "var": "$sel_text1",
+  "en": "You should think it over"
+ },
+ {
+  "line": 27288,
+  "var": "$sel_text2",
+  "en": "It's a donation -- why not take it?"
+ },
+ {
+  "line": 27827,
+  "var": "$sel_text1",
+  "en": "Chase him anyway"
+ },
+ {
+  "line": 27828,
+  "var": "$sel_text2",
+  "en": "Double-check, just in case"
+ },
+ {
+  "line": 28493,
+  "var": "$sel_text1",
+  "en": "Ah -- I just had a fun idea"
+ },
+ {
+  "line": 28494,
+  "var": "$sel_text2",
+  "en": "Tell her the truth"
+ },
+ {
+  "line": 28854,
+  "var": "$sel_text1",
+  "en": "Watch her for a bit"
+ },
+ {
+  "line": 28855,
+  "var": "$sel_text2",
+  "en": "Mess with her"
+ },
+ {
+  "line": 32145,
+  "var": "$sel_text1",
+  "en": "\"Well, it's not like I don't know\""
+ },
+ {
+  "line": 32146,
+  "var": "$sel_text2",
+  "en": "\"...\""
+ },
+ {
+  "line": 32457,
+  "var": "$sel_text1",
+  "en": "Tell her the snake was venomous"
+ },
+ {
+  "line": 32458,
+  "var": "$sel_text2",
+  "en": "Reassure her with a joke"
+ },
+ {
+  "line": 32894,
+  "var": "$sel_text1",
+  "en": "Watch her for a bit"
+ },
+ {
+  "line": 32895,
+  "var": "$sel_text2",
+  "en": "Call out to her"
+ },
+ {
+  "line": 33735,
+  "var": "$sel_text1",
+  "en": "Should I lend a hand?"
+ },
+ {
+  "line": 33736,
+  "var": "$sel_text2",
+  "en": "Jump in if it comes to that"
+ },
+ {
+  "line": 34065,
+  "var": "$sel_text1",
+  "en": "Education, you say..."
+ },
+ {
+  "line": 34066,
+  "var": "$sel_text2",
+  "en": "\"True, she's no ordinary cat\""
+ },
+ {
+  "line": 35532,
+  "var": "$sel_text1",
+  "en": "Wasn't it Lettie's?"
+ },
+ {
+  "line": 35533,
+  "var": "$sel_text2",
+  "en": "By process of elimination..."
+ },
+ {
+  "line": 39870,
+  "var": "$sel_text1",
+  "en": "Leave it to Lapis"
+ },
+ {
+  "line": 39871,
+  "var": "$sel_text2",
+  "en": "It only counts if I make it"
+ },
+ {
+  "line": 39972,
+  "var": "$sel_text1",
+  "en": "\"Molbugay Grass\""
+ },
+ {
+  "line": 39973,
+  "var": "$sel_text2",
+  "en": "\"Pipicris Grass\""
+ },
+ {
+  "line": 39974,
+  "var": "$sel_text3",
+  "en": "\"Rootless Grass\""
+ },
+ {
+  "line": 41832,
+  "var": "$sel_text1",
+  "en": "Teach her properly"
+ },
+ {
+  "line": 41833,
+  "var": "$sel_text2",
+  "en": "Tease her a little"
+ },
+ {
+  "line": 42357,
+  "var": "$sel_text1",
+  "en": "Resist to the bitter end"
+ },
+ {
+  "line": 42358,
+  "var": "$sel_text2",
+  "en": "Give in right away"
+ },
+ {
+  "line": 42738,
+  "var": "$sel_text1",
+  "en": "Treat her here"
+ },
+ {
+  "line": 42739,
+  "var": "$sel_text2",
+  "en": "Take her to Fee"
+ },
+ {
+  "line": 45227,
+  "var": "$sel_text1",
+  "en": "'A shady guy really is bad news'"
+ },
+ {
+  "line": 45228,
+  "var": "$sel_text2",
+  "en": "'Yeah. Maybe I am a shady guy'"
+ },
+ {
+  "line": 45369,
+  "var": "$sel_text1",
+  "en": "\"Different stations...? Bring it on\""
+ },
+ {
+  "line": 45370,
+  "var": "$sel_text2",
+  "en": "\"Is it too much, even for me?\""
+ },
+ {
+  "line": 47608,
+  "var": "$sel_text1",
+  "en": "Wait here for them to get back"
+ },
+ {
+  "line": 47609,
+  "var": "$sel_text2",
+  "en": "Go meet Lettie"
+ },
+ {
+  "line": 48138,
+  "var": "$sel_text1",
+  "en": "Reach for her bra"
+ },
+ {
+  "line": 48139,
+  "var": "$sel_text2",
+  "en": "Reach for her panties"
+ },
+ {
+  "line": 49350,
+  "var": "$sel_text1",
+  "en": "Nah, we could do it right here..."
+ },
+ {
+  "line": 49351,
+  "var": "$sel_text2",
+  "en": "Yeah, let's head back"
+ },
+ {
+  "line": 50311,
+  "var": "$sel_text1",
+  "en": "\"I'm this girl's man. Got a problem?\""
+ },
+ {
+  "line": 50312,
+  "var": "$sel_text2",
+  "en": "Lead Lettie out into the hallway"
+ },
+ {
+  "line": 52825,
+  "var": "$sel_text1",
+  "en": "Cum inside"
+ },
+ {
+  "line": 52826,
+  "var": "$sel_text2",
+  "en": "Cum outside"
+ },
+ {
+  "line": 56079,
+  "var": "$sel_text1",
+  "en": "Read the diary more closely"
+ },
+ {
+  "line": 56080,
+  "var": "$sel_text2",
+  "en": "Never mind the diary -- snacks!"
+ },
+ {
+  "line": 60342,
+  "var": "$sel_text1",
+  "en": "Leave her be"
+ },
+ {
+  "line": 60343,
+  "var": "$sel_text2",
+  "en": "Can't leave her this defenseless"
+ },
+ {
+  "line": 68843,
+  "var": "$sel_text1",
+  "en": "\"Anything's fine. Whatever's on hand\""
+ },
+ {
+  "line": 68844,
+  "var": "$sel_text2",
+  "en": "\"I want to eat you\""
+ }
+]

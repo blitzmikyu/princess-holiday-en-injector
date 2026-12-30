@@ -1,0 +1,173 @@
+[
+  {
+    "id": "princess-holiday:L13-13:1481da8fb707",
+    "game": "princess-holiday",
+    "script": "nscript.dat",
+    "locator": "lines:13-13",
+    "source": "Princess Holiday ～転がるりんご亭千夜一夜～",
+    "line_start": 13,
+    "line_end": 13
+  },
+  {
+    "id": "princess-holiday:L47-47:8f26d438109c",
+    "game": "princess-holiday",
+    "script": "nscript.dat",
+    "locator": "lines:47-47",
+    "source": "終了",
+    "line_start": 47,
+    "line_end": 47
+  },
+  {
+    "id": "princess-holiday:L198-198:bf69c5f6e8ce",
+    "game": "princess-holiday",
+    "script": "nscript.dat",
+    "locator": "lines:198-198",
+    "source": "－－－－－　空データ　－－－－－",
+    "line_start": 198,
+    "line_end": 198
+  },
+  {
+    "id": "princess-holiday:L730-730:e0c74c12575c",
+    "game": "princess-holiday",
+    "script": "nscript.dat",
+    "locator": "lines:730-730",
+    "source": "（選択肢）",
+    "line_start": 730,
+    "line_end": 730
+  },
+  {
+    "id": "princess-holiday:L2275-2275:1625179badc0",
+    "game": "princess-holiday",
+    "script": "nscript.dat",
+    "locator": "lines:2275-2275",
+    "source": "月",
+    "line_start": 2275,
+    "line_end": 2275
+  },
+  {
+    "id": "princess-holiday:L2282-2282:85217f7aff77",
+    "game": "princess-holiday",
+    "script": "nscript.dat",
+    "locator": "lines:2282-2282",
+    "source": "日",
+    "line_start": 2282,
+    "line_end": 2282
+  },
+  {
+    "id": "princess-holiday:L2289-2289:7a661802fe61",
+    "game": "princess-holiday",
+    "script": "nscript.dat",
+    "locator": "lines:2289-2289",
+    "source": "時",
+    "line_start": 2289,
+    "line_end": 2289
+  },
+  {
+    "id": "princess-holiday:L2296-2296:f2184f200a10",
+    "game": "princess-holiday",
+    "script": "nscript.dat",
+    "locator": "lines:2296-2296",
+    "source": "分　",
+    "line_start": 2296,
+    "line_end": 2296
+  },
+  {
+    "id": "princess-holiday:L2298-2298:6e34df7d77f1",
+    "game": "princess-holiday",
+    "script": "nscript.dat",
+    "locator": "lines:2298-2298",
+    "source": "レティＥＤ",
+    "line_start": 2298,
+    "line_end": 2298
+  },
+  {
+    "id": "princess-holiday:L2299-2299:c347a1985a14",
+    "game": "princess-holiday",
+    "script": "nscript.dat",
+    "locator": "lines:2299-2299",
+    "source": "フィーＥＤ",
+    "line_start": 2299,
+    "line_end": 2299
+  },
+  {
+    "id": "princess-holiday:L2300-2300:8ec1e9ec49f8",
+    "game": "princess-holiday",
+    "script": "nscript.dat",
+    "locator": "lines:2300-2300",
+    "source": "エルＥＤ　",
+    "line_start": 2300,
+    "line_end": 2300
+  },
+  {
+    "id": "princess-holiday:L2301-2301:ac2e6e47ace8",
+    "game": "princess-holiday",
+    "script": "nscript.dat",
+    "locator": "lines:2301-2301",
+    "source": "レイ姉ＥＤ",
+    "line_start": 2301,
+    "line_end": 2301
+  },
+  {
+    "id": "princess-holiday:L2302-2302:ea41f61dcdb0",
+    "game": "princess-holiday",
+    "script": "nscript.dat",
+    "locator": "lines:2302-2302",
+    "source": "ラピスＥＤ",
+    "line_start": 2302,
+    "line_end": 2302
+  },
+  {
+    "id": "princess-holiday:L2303-2303:ec0c30037a7e",
+    "game": "princess-holiday",
+    "script": "nscript.dat",
+    "locator": "lines:2303-2303",
+    "source": "シンフォニア編",
+    "line_start": 2303,
+    "line_end": 2303
+  },
+  {
+    "id": "princess-holiday:L2304-2304:964d765a4fec",
+    "game": "princess-holiday",
+    "script": "nscript.dat",
+    "locator": "lines:2304-2304",
+    "source": "レティの休日",
+    "line_start": 2304,
+    "line_end": 2304
+  },
+  {
+    "id": "princess-holiday:L2307-2307:7dbc45a10ac6",
+    "game": "princess-holiday",
+    "script": "nscript.dat",
+    "locator": "lines:2307-2307",
+    "source": "ぶどうの月",
+    "line_start": 2307,
+    "line_end": 2307
+  },
+  {
+    "id": "princess-holiday:L2308-2308:a0cbb5aa9e4b",
+    "game": "princess-holiday",
+    "script": "nscript.dat",
+    "locator": "lines:2308-2308",
+    "source": "　収穫の月",
+    "line_start": 2308,
+    "line_end": 2308
+  },
+  {
+    "id": "princess-holiday:L2309-2309:e3772d302713",
+    "game": "princess-holiday",
+    "script": "nscript.dat",
+    "locator": "lines:2309-2309",
+    "source": "スライム月",
+    "line_start": 2309,
+    "line_end": 2309
+  },
+  {
+    "id": "princess-holiday:L2316-2316:85217f7aff77",
+    "game": "princess-holiday",
+    "script": "nscript.dat",
+    "locator": "lines:2316-2316",
+    "source": "日",
+    "line_start": 2316,
+    "line_end": 2316
+  }
+]
